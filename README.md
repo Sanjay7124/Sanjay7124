@@ -4,7 +4,7 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="280" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+<img align="right" width="280" src="https://media.giphy.com/media/citBl9yPwnUOs/giphy.gif"/>
 
 🎓 &nbsp;**B.Tech CSE – AI** &nbsp;|&nbsp; Dr. M.G.R. Educational and Research Institute, Chennai &nbsp;*(2022 – 2026)*
 
@@ -87,7 +87,7 @@
 
 ### 🎮 GameSage — AI Game Purchase Assistant
 
-<img align="right" width="260" src="https://media.giphy.com/media/f9k1tV7HyORcngKF8v/giphy.gif"/>
+<img align="right" width="260" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGdscnFwYml6dXNyamJ6MDZ4anNyZzM0MnUzaGlhOWl0azFnN3ZieCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1uaLFp7lwTznrDowaR/giphy.gif"/>
 
 > **ML-powered web app that tells you exactly when to buy a game.**
 
@@ -107,7 +107,7 @@
 
 ### 🎵 Lyric Maker — Real-Time LCD Lyric Bridge
 
-<img align="right" width="260" src="https://media.giphy.com/media/citBl9yPwnUOs/giphy.gif"/>
+<img align="right" width="260" src="https://media.tenor.com/YyVcCBs8paMAAAAi/record-player-pixel-art.gif"/>
 
 > **Syncs live song lyrics to a physical Arduino LCD display in real time.**
 
