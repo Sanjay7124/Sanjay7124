@@ -3,7 +3,7 @@
 </div>
 
 ## 👨‍💻 About Me
-
+ 
 <img align="right" width="280" src="https://media.giphy.com/media/citBl9yPwnUOs/giphy.gif"/>
 
 🎓 &nbsp;**M.Tech CSE – AI/ML** &nbsp;|&nbsp; SRM Institute of Science and Technology, Chennai &nbsp;*(2026 – 2028)*
