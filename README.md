@@ -76,11 +76,11 @@
 
 **CS Fundamentals**
  
-![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-6C4DF6?style=flat-square&logo=thealgorithms&logoColor=white)
-![OOP](https://img.shields.io/badge/OOP-E34F26?style=flat-square&logo=hackthebox&logoColor=white)
-![DBMS](https://img.shields.io/badge/DBMS-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Operating Systems](https://img.shields.io/badge/Operating%20Systems-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Computer Networks](https://img.shields.io/badge/Computer%20Networks-00599C?style=flat-square&logo=cisco&logoColor=white)
+![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-6C4DF6?style=flat-square)
+![OOP](https://img.shields.io/badge/OOP-E34F26?style=flat-square)
+![DBMS](https://img.shields.io/badge/DBMS-4479A1?style=flat-square)
+![Operating Systems](https://img.shields.io/badge/Operating%20Systems-FCC624?style=flat-square)
+![Computer Networks](https://img.shields.io/badge/Computer%20Networks-00599C?style=flat-square)
 
 ---
 
